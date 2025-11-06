@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Nique ❤️</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+    
+    <style>
+        /* CSS para estilizar a página */
+        body {
+            background-color: white; /* Fundo branco */
+            color: #ff69b4; /* Fonte preta */
+            font-family: 'UnifrakturMaguntia', serif; /* Fonte Gótica */
+            display: flex; /* Centraliza o conteúdo */
+            justify-content: center;
+            align-items: center;
+            height: 100vh; /* Ocupa a altura total da tela */
+            margin: 0;
+            overflow: hidden; /* Evita barras de rolagem desnecessárias */
+            position: relative; /* Essencial para posicionar as imagens de fundo */
+        }
+
+        /* Estilo para o texto principal */
+        .mensagem {
+            font-size: 8vw; /* Tamanho do texto responsivo */
+            z-index: 10; /* Garante que o texto fique acima das imagens */
+            text-align: center;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.7); /* Fundo semi-transparente para o texto ficar legível */
+            border-radius: 15px; /* Bordas arredondadas para o fundo do texto */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave para destacar */
+        }
+
+        /* Estilo para as imagens de fundo */
+        .background-image {
+            position: absolute; /* Permite posicionar livremente */
+            width: 150px; /* Tamanho pequeno para as imagens */
+            height: 150px; /* Mantém a proporção */
+            object-fit: cover; /* Garante que a imagem preencha o espaço sem distorção */
+            opacity: 0.4; /* Deixa as imagens um pouco transparentes (40%) */
+            filter: grayscale(20%); /* Um leve filtro para suavizar, opcional */
+            z-index: 1; /* Coloca as imagens atrás do texto */
+            border-radius: 10px; /* Bordas levemente arredondadas */
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Pequena sombra para cada imagem */
+        }
+
+        /* Posicionamento específico para cada imagem */
+        #img1 {
+            top: 5%;
+            left: 5%;
+            transform: rotate(-15deg); /* Pequena rotação */
+        }
+
+        #img2 {
+            bottom: 10%;
+            right: 15%;
+            transform: rotate(10deg);
+        }
+
+        #img3 {
+            top: 20%;
+            right: 10%;
+            transform: rotate(5deg);
+        }
+        
+        #img4 {
+            bottom: 5%;
+            left: 5%;
+            transform: rotate(-5deg);
+        }
+        
+        #img5 {
+            top: 40%;
+            left: 15%;
+            width: 100px; /* Tamanho ligeiramente menor */
+            height: 100px;
+            opacity: 0.6; /* Um pouco menos transparente */
+            transform: rotate(20deg);
+        }
+        
+        #img6 {
+            bottom: 25%;
+            left: 30%;
+            width: 80px; /* Ainda menor */
+            height: 80px;
+            opacity: 0.5;
+            transform: rotate(-25deg);
+        }
+
+        #img7 { /* Nova posição */
+            top: 15%;
+            left: 45%;
+            width: 120px;
+            height: 120px;
+            opacity: 0.4;
+            transform: rotate(30deg);
+        }
+
+        #img8 { /* Nova posição */
+            bottom: 20%;
+            right: 5%;
+            width: 90px;
+            height: 90px;
+            opacity: 0.7;
+            transform: rotate(-10deg);
+        }
+        
+        /* Media Queries para Responsividade (ajusta o tamanho do texto em telas menores) */
+        @media (max-width: 600px) {
+            .mensagem {
+                font-size: 12vw; /* Aumenta um pouco para telas pequenas */
+            }
+            .background-image {
+                width: 100px;
+                height: 100px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <img id="img1" class="background-image" src="foto-nique.png" alt="Foto de Nique">
+    <img id="img2" class="background-image" src="emoji-rosa.png" alt="Emoji com rosa">
+    <img id="img3" class="background-image" src="emoji-rosa.png" alt="Emoji com rosa">
+    <img id="img4" class="background-image" src="foto-nique.png" alt="Foto de Nique">
+    <img id="img5" class="background-image" src="emoji-rosa.png" alt="Emoji com rosa">
+    <img id="img6" class="background-image" src="emoji-rosa.png" alt="Emoji com rosa">
+    <img id="img7" class="background-image" src="foto-nique.png" alt="Outra foto de Nique">
+    <img id="img8" class="background-image" src="emoji-rosa.png" alt="Outro emoji com rosa">
+
+
+    <img id="img9" class="background-image" src="kitty.png" alt="Hello Kitty">
+    <img id="img10" class="background-image" src="kitty.png" alt="Hello Kitty">
+    <img id="img11" class="background-image" src="kitty.png" alt="Hello Kitty">
+
+    <div class="mensagem">
+        Eu Te Amo Nique
+    </div>
+
+</body>
+</html>
